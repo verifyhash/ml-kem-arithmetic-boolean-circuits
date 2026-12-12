@@ -1,0 +1,42 @@
+# NIST FIPS 203 ML-KEM (q=3329) mlkem_decompress_4 - LSB-first little-endian fields
+# Basis: {AND, XOR, XNOR} (0 NOT gates, 0 dead gates)
+# Stats: Total=37, AND=8, XOR=29, XNOR=0, GD=14, AD=5
+Inputs: x0 x1 x2 x3
+Outputs: y0 y1 y2 y3 y4 y5 y6 y7 y8 y9 y10 y11
+XOR t0 x0 x3
+XOR t1 x1 x3
+XOR t2 t0 x1
+AND t3 t0 t1
+XOR t4 t3 x3
+XOR t5 x1 x2
+AND t6 x1 x2
+XOR t7 x2 x3
+AND t8 x2 x3
+XOR y6 x0 x2
+AND t9 x0 x2
+XOR t10 t9 t2
+AND t11 t9 t10
+XOR t12 t9 t11
+XOR t13 t12 t4
+XOR t14 t12 t5
+XOR y8 t13 t5
+AND t15 t13 t14
+XOR t16 t12 t15
+XOR t17 t16 t6
+XOR t18 t16 t7
+XOR y9 t17 t7
+AND t19 t17 t18
+XOR t20 t16 t19
+XOR t21 t20 t8
+XOR t22 t20 x3
+XOR y10 t21 x3
+AND t23 t21 t22
+XOR y11 t20 t23
+XOR t24 x0 x0
+XOR y0 x3 t24
+XOR y1 x0 x0
+XOR y2 x0 x0
+XOR y3 x0 x0
+XOR y4 x0 t24
+XOR y5 x1 t24
+XOR y7 t9 t2

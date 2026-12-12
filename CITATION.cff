@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these FIPS 203 ML-KEM Boolean circuits, please cite this release."
+title: "NIST FIPS 203 ML-KEM (q=3329) Zero-NOT Boolean Circuits (20 Circuits: CBD, Compress/Decompress, ModMul, NTT Butterfly & BaseCaseMultiply)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/ml-kem-arithmetic-boolean-circuits"

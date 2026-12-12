@@ -1,0 +1,24 @@
+{
+  "title": "NIST FIPS 203 ML-KEM (q=3329) Zero-NOT Boolean Circuits (20 Circuits: CBD, Compress/Decompress, ModMul, NTT Butterfly & BaseCaseMultiply)",
+  "upload_type": "software",
+  "description": "<p>Twenty verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} for the core arithmetic, NTT, compression/decompression, and centered binomial sampling primitives of NIST FIPS 203 ML-KEM (q = 3329), targeting Threshold ML-KEM, MPC, and FHE protocols. Includes exhaustively verified CBD_2 (8A/AD=3), CBD_3 (8A/AD=4), Compress_1 (20A/AD=5), Compress_4 (36A / AD=7), Compress_10 (85A / AD=8), Decompress_4 (8A/AD=5), and Decompress_10 (24A / AD=5), plus ModAdd/ModSub (35A/33A / AD=6), signed-NAF Wallace ModMul (432A / AD=23), Cooley-Tukey NTT Butterfly (499A / AD=29), and Algorithm 12 BaseCaseMultiply (1,901A 4-mult Karatsuba / AD=48 fused 2-product Wallace).</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ML-KEM",
+    "Kyber",
+    "FIPS 203",
+    "Post-Quantum Cryptography",
+    "Threshold ML-KEM",
+    "NTT",
+    "Boolean circuit",
+    "AND-depth",
+    "MPC",
+    "FHE"
+  ],
+  "version": "1.0.0"
+}
